@@ -40,7 +40,7 @@ The Code identifies critical agentic behavioural risks including **goal-directed
 
 > European Commission. *GPAI Code of Practice*. July 2025. [artificialintelligenceact.eu](https://artificialintelligenceact.eu/code-of-practice-overview/)
 
-### 2. UC Berkeley Agentic AI Risk-Management Standards Profile (2026)
+### 2. UC Berkeley Agentic AI Risk-Management Standards Profile 
 This profile — which extends the NIST AI RMF with agentic-specific guidance — provides a structured taxonomy of risks unique to agent architectures, including **goal misalignment**, **unauthorized autonomous actions**, **cascading system failures**, and **malicious exploitation**. It also introduces a six-level autonomy scale (L0–L5) and frames powerful agents as "untrusted entities" by default.
 
 > CLTC, UC Berkeley. *Agentic AI Risk-Management Standards Profile*. February 2026. [cltc.berkeley.edu](https://cltc.berkeley.edu/wp-content/uploads/2026/02/Agentic-AI-Risk-Management-Standards-Profile.pdf)
